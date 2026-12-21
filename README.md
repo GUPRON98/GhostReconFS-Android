@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh GhostReconFS-v1.0.1.apk](GhostReconFS-v1.0.1.apk)** · Android 5.0 ke atas
+**[Unduh GhostReconFS-v1.0.1.apk](../../releases)** · Android 5.0 ke atas
 
 Ghost Recon: Future Soldier (Gameloft) — game Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
